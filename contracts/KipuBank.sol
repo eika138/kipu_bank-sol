@@ -211,7 +211,5 @@ contract KipuBank {
         if (!success) {
             revert KipuBank__TransferFailed();
         }
-    }
-
-"Add KipuBank smart contract"
+    
 }
